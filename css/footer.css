@@ -8,4 +8,41 @@ footer{
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
+    color: rgb(255, 255, 255);
+}
+
+.redes-sociais {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.redes {
+    width: 2.6rem;
+    height: 2.5rem; 
+}
+
+.redes:hover {
+    transform: scale(1.2);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.insta {
+    width:3.7rem;
+    height: 3.2rem;
+}
+
+.insta:hover {
+    transform: scale(1.2);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.special-elite-regular {
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.3rem;
 }

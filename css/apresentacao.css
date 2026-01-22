@@ -1,19 +1,59 @@
 
 
 .apresentacao{
-    width: 95vw;
-    height: 50vw;
+    width: 85vw;
+    height: 46vw;
     display: flex;
     flex-direction: row;
     gap: 20px;
     align-items: center;
-    border: 1px solid red;
+    justify-content: space-between;
+    color: rgb(255, 255, 255);
+
 }
 
+
 .text-apresentacao {
+    width: 50%;
+    height: 50%;
     display: flex;
     flex-direction: column;
+    justify-content: start;
+    align-items: start;
     gap: 20px;
+    text-anchor: middle;
+    
+}
+
+.logo{
+  width: 100%;
+  max-width: 600px;
+}
+
+.logo text{
+
+  font-size: 64px;
+
+  fill: none; /* SEM fundo */
+  stroke: #ffffff; /* cor do contorno */
+  stroke-width: 2;
+
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+
+  text-anchor:middle;
+  animation: desenhar 10s ease forwards;
+}
+
+@keyframes desenhar{
+  to{
+    stroke-dashoffset: 0;
+  }
+}
+
+
+.text-apresentacao p {
+    font-size: 1.2rem;
 }
 
 .img{

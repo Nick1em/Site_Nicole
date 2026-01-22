@@ -12,18 +12,29 @@
     <link rel="stylesheet" href="/css/cards.css">
     <link rel="stylesheet" href="/css/footer.css">
 
+    <!-- Fontes Google Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&family=Cinzel+Decorative:wght@400;700;900&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playpen+Sans+Thai:wght@100..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Sour+Gummy:ital@0;1&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&family=Cinzel+Decorative:wght@400;700;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playpen+Sans+Thai:wght@100..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Sour+Gummy:ital@0;1&family=Space+Grotesk:wght@300..700&family=Special+Elite&display=swap"
+        rel="stylesheet">
+
 </head>
 
 <body>
 
     <section class="apresentacao">
         <div class="text-apresentacao">
-            <h1> Oieee</h1>
-            <p> Sou a Nicole, mais conhecida como nii.bit :)
-                Desenvolvedora Web brasileira, apaixonada por criar experiências digitais.
-                Trabalho com front-end e back-end, criando sites e aplicações web modernas.
-                Atualmente estou explorando um lado mais artístico e interativo do desenvolvimento web.
-            </p>
+            <svg class="logo" viewBox="0 0 600 120" y="50" x="0" dominant-baseline="middle">
+                <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle">
+                    Oi mundo ✨
+                </text>
+            </svg>
+
+            <p id="type"></p>
         </div>
         <div>
             <img class="img" src="img/1.png" alt="">
@@ -31,15 +42,23 @@
     </section>
 
     <section class="projetos">
+
         <div class="titulo">
-            <h2> Minhas Criações </h2>
-            <span> Todos os projetos que trabalhei.</span>
+            <h2> Sites </h2>
+            <span> Das reuniões para a internet.</span>
         </div>
 
         <div class="cards">
 
             <article class="card">
-                <img src="/img/site.png" alt="">
+
+                <div class="link-card">
+                    <img src="/img/site.png" alt="">
+                    <div class="overlay">
+                        <a href="#" class="btn">Ver site</a>
+                        <a href="#" class="btn">GitHub</a>
+                    </div>
+                </div>
 
                 <div class="text-card">
                     <h3>Título 1</h3>
@@ -50,14 +69,26 @@
                         into electronic typesetting, remaining essentially unchanged. It was popularised
                         in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages,
                         and more recently with desktop publishing software like Aldus PageMaker
-                        including versions of Lorem Ipsum.</p>
+                        including versions of Lorem Ipsum.
+                    </p>
+                    <div class="tecnologias">
+                        <p>HTML</p>
+                        <p>CSS</p>
+                        <p>JavaScript</p>
+                        <p>Firebase</p>
+                    </div>
                 </div>
-
-                <a href="#">Ver projeto</a>
             </article>
 
             <article class="card">
-                <img src="" alt="">
+
+                <div class="link-card">
+                    <img src="/img/site.png" alt="">
+                    <div class="overlay">
+                        <a href="#" class="btn">Ver site</a>
+                        <a href="#" class="btn">GitHub</a>
+                    </div>
+                </div>
 
                 <div class="text-card">
                     <h3>Título 2</h3>
@@ -68,14 +99,26 @@
                         into electronic typesetting, remaining essentially unchanged. It was popularised
                         in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages,
                         and more recently with desktop publishing software like Aldus PageMaker
-                        including versions of Lorem Ipsum.</p>
+                        including versions of Lorem Ipsum.
+                    </p>
+                    <div class="tecnologias">
+                        <p>HTML</p>
+                        <p>CSS</p>
+                        <p>JavaScript</p>
+                    </div>
                 </div>
 
-                <a href="#">Ver projeto</a>
             </article>
 
             <article class="card">
-                <img src="" alt="">
+
+                <div class="link-card">
+                    <img src="/img/site.png" alt="">
+                    <div class="overlay">
+                        <a href="#" class="btn">Ver site</a>
+                        <a href="#" class="btn">GitHub</a>
+                    </div>
+                </div>
 
                 <div class="text-card">
                     <h3>Título 3</h3>
@@ -86,18 +129,31 @@
                         into electronic typesetting, remaining essentially unchanged. It was popularised
                         in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages,
                         and more recently with desktop publishing software like Aldus PageMaker
-                        including versions of Lorem Ipsum.</p>
+                        including versions of Lorem Ipsum.
+                    </p>
+
+                    <div class="tecnologias">
+                        <p>HTML</p>
+                        <p>Tailwind</p>
+                        <p>React</p>
+                        <p>Next</p>
+                    </div>
                 </div>
 
-                <a href="#">Ver projeto</a>
+
             </article>
+
     </section>
 
     <footer>
-        <span>Feito por nii.bit 💜</span>
-        <div>redes sociais </div>
+        <span class="special-elite-regular">Feito por nii.bit 💜</span>
+        <div class="redes-sociais">
+            <img class="insta" src="/img/icone insta.png" alt="Instagram">
+            <img class="redes" src="/img/icone linkedin.png" alt="LinkedIn">
+            <img class="redes" src="/img/tik-tok.png" alt="TikTok">
+        </div>
     </footer>
-
+    <script src="js/script.js"></script>
 </body>
 
 </html>

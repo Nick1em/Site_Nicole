@@ -1,41 +1,142 @@
-
 .titulo {
     display: flex;
     flex-direction: column;
-    align-items:  center;
-    gap:5px;
+    align-items: center;
+    gap: 5px;
     margin-bottom: 8vw;
 }
 
-.cards{
+.cards {
     width: 90vw;
-    display: flex;
-    flex-direction: row;
-    gap: 20px;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 por linha */
+    gap: 24px;
 }
 
-.card{
-    border-radius: 5%;
+.card {
+    border-radius: 3%;
     width: 28vw;
     height: 42vw;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 10px;
-    box-shadow: 5px 10px 20px #ade9e4;
+    box-shadow: 5px 10px 20px #fc99f3;
+    overflow: hidden;
+
+    animation: shadowColor 7s infinite alternate;
 }
 
-.card img{
+@keyframes shadowColor {
+    0% {
+        box-shadow: 5px 10px 20px #fc99f3;
+    }
+
+    50% {
+        box-shadow: 5px 10px 20px #89daff;
+    }
+
+    100% {
+        box-shadow: 5px 10px 20px #a4ffc7;
+    }
+}
+
+.link-card {
+    position: relative;
+    border-radius: 10%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.link-card img {
     width: 23rem;
     height: 15rem;
-    border-radius: 10%;
-    object-fit: cover; 
+    object-fit: cover;
+}
+
+/* DEGRADÊ branco */
+.link-card::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+         rgb(255, 255, 255), /* branco */
+        rgba(255,255,255,0)   /* transparente */
+    );
+
+    z-index: 1;
+    pointer-events: none; /* não bloqueia hover */
+}
+
+.link-card img:hover {
+    transform: scale(1.05);
+    transition: transform 0.5s ease-in-out;
+}
+
+.overlay {
+    position: absolute;
+    margin-left: 6rem;
+    bottom: 0;
+    width: 50%;
+    height: 15%;
+    display: flex;
+    justify-items: center;
+    gap: 12px;
+
+    opacity: 0;
+    transition: 0.7s ease;
+    z-index: 2;
+}
+
+.link-card:hover .overlay {
+    opacity: 1;
+}
+
+/* botões */
+.btn {
+    padding: 8px 16px;
+    background: #c4fff7;
+    color: #111;
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #fc99f3;
+    color: white;
 }
 
 .text-card {
     display: flex;
-    flex-direction: column ;
+    flex-direction: column;
     gap: 10px;
+    width: 90%;
 }
 
+.text-card p {
+    font-size: 0.9rem;
+}
+
+.tecnologias {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+}
+
+.tecnologias p {
+    font-size: 1rem;
+    background-color: #c9eeff;
+    border-radius: 9999px;
+
+    padding: 4px 12px;
+    /* controla o espaço interno */
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}

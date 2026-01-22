@@ -5,7 +5,7 @@
 }
 
 body {
-    background: linear-gradient(270deg, #fc99f3, #c4fff7, #a4ffc7);
+    background: linear-gradient(270deg, #fc99f3, #89daff, #a4ffc7);
     background-size: 600% 600%;
     animation: gradient 10s ease infinite;
 
@@ -27,4 +27,20 @@ body {
     100% {
         background-position: 0% 50%;
     }
+}
+
+h1, h2, h3, text {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+h1 {
+    font-size: 5rem;
+}
+
+h2{
+    font-size: 3rem; 
+}
+
+p, span {
+    font-family: "Inter", sans-serif;
 }
